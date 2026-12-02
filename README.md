@@ -289,3 +289,6 @@ Curated list of open source and comercial tools, services, libraries, documentat
 
 * [Reply](https://reply.io/) - Automate communication with inbound leads at scale while providing a personal touch. Using Reply, you can instantly connect with trial users, blog subscribers and leads with demo requests, automate lead nurturing throughout the sales cycle, and re-engage stale opportunities.
 
+## Robotics
+
+* [Botstest](https://botstest.com/) - A directory of robot models, embodied AI tools, datasets, and learning resources.

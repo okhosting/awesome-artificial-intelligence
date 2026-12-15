@@ -228,6 +228,8 @@ Curated list of open source and comercial tools, services, libraries, documentat
 * [Awesome AI bioinformatics](https://github.com/HongxinXiang/awesome-ai-bioinformatics) - A curated list of awesome AI and Bioinformatics.
 
 * [Awesome NeuroAI Papers](https://github.com/CYHSM/awesome-neuro-ai-papers) - Papers from the intersection of deep learning and neuroscience.
+
+* [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) - Open 15-language health reference directory (CC BY 4.0) with 5 clinical/nutrition SKILL.md agent skills, zero-auth Remote MCP server (https://healthvietnam.com/mcp), and 41 free browser-private clinical calculators.
  
 ## Chatbots
 

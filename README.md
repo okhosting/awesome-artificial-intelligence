@@ -261,6 +261,8 @@ Curated list of open source and comercial tools, services, libraries, documentat
 
 * [Synthesia](https://www.synthesia.io/) - Create videos from plain text in minutes.
  
+* [SpokesX](https://www.spokesx.com/) - AI spokesperson video creation and marketing workspace with reusable brand actors, dual-mode video generation, pre-publish review, and free browser planning tools.
+ 
 * [MidJourney](https://midjourney.com/) - Midjourney is an independent research lab exploring new mediums of thought and expanding the imaginative powers of the human species.
  
 * [Diffusion Bee](https://diffusionbee.com/) - Create Amazing Images Using AI.

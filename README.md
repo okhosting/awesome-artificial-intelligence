@@ -263,6 +263,8 @@ Curated list of open source and comercial tools, services, libraries, documentat
  
 * [SpokesX](https://www.spokesx.com/) - AI spokesperson video creation and marketing workspace with reusable brand actors, dual-mode video generation, pre-publish review, and free browser planning tools.
 
+* [Improvado AI Agent](https://improvado.io/products/ai-agent) - Ask questions about connected marketing data and compare campaign performance.
+
 * [Magic Hour](https://magichour.ai/) - Browser-based AI video, image, and audio creation and editing platform for creators and teams, with a free tier, REST API, and official SDKs.
  
 * [MidJourney](https://midjourney.com/) - Midjourney is an independent research lab exploring new mediums of thought and expanding the imaginative powers of the human species.
